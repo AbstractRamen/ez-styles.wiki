@@ -26,8 +26,7 @@ Bonuses:
 
 ## Built With
 
-* [React](https://facebook.github.io/react/)
-* [Create React App](https://github.com/facebookincubator/create-react-app)
+Pure Vanilla JS
 
 ## Alternative Project
 
